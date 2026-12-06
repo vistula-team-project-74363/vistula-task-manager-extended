@@ -115,9 +115,13 @@ Example response of `GET /tasks?select=*,categories(name)`:
 | `config.json` | Public Supabase configuration |
 | `info.json` | Application information (student ID, name, version) |
 | `database.sql` | SQL for tables, relationship, RLS policies and sample data |
-| `statistics.html` | Statistics page, added by my partner through a Pull Request |
+| `statistics.html` | Statistics page (total, completed, incomplete, % completed, tasks and completed tasks per category), added through a Pull Request |
 
 ## Team collaboration (Pull Requests)
 
-- Pull Request merged into my repository (statistics page by my partner): _link to be added_
-- My Pull Request merged into my partner's repository: _link to be added_
+**Note: this collaboration was simulated by me (student 74363).** I could not find a partner, so, as allowed by the lecturer's announcement for students without a partner, I used my second GitHub account **[olukorede22](https://github.com/olukorede22)** to play the role of the partner, including the Pull Requests.
+
+- Pull Request merged into my repository – statistics page (`statistics.html`) created by the partner account `olukorede22`:
+  https://github.com/vistula-team-project-74363/vistula-task-manager-extended/pull/1
+- My Pull Request merged into the partner's repository – statistics page extended with the number of completed tasks per category:
+  https://github.com/olukorede22/vistula-task-manager-extended/pull/1
